@@ -1,0 +1,87 @@
+{
+ "uc_id": "PK.KP.LDR.SAMARBAG",
+ "name_en": "Samarbagh (barwa)",
+ "district_id": "PK.KP.LDR",
+ "dekads": [
+  {
+   "start": "2026-10-11",
+   "end": "2026-10-20",
+   "et_mm": 23.6,
+   "rain_mm": 22.2,
+   "deficit_mm": 1.4,
+   "status": "nodata",
+   "pct": 16,
+   "normal_mm": 25.1,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-10-21",
+   "end": "2026-10-31",
+   "et_mm": 27.0,
+   "rain_mm": 2.7,
+   "deficit_mm": 24.3,
+   "status": "nodata",
+   "pct": 42,
+   "normal_mm": 25.3,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-01",
+   "end": "2026-11-10",
+   "et_mm": 20.2,
+   "rain_mm": 3.2,
+   "deficit_mm": 17.0,
+   "status": "nodata",
+   "pct": 52,
+   "normal_mm": 16.0,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "et_mm": 15.4,
+   "rain_mm": 33.8,
+   "deficit_mm": -18.4,
+   "status": "nodata",
+   "pct": 16,
+   "normal_mm": 15.3,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-21",
+   "end": "2026-11-30",
+   "et_mm": 17.9,
+   "rain_mm": 0.0,
+   "deficit_mm": 17.9,
+   "status": "nodata",
+   "pct": 64,
+   "normal_mm": 15.8,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-12-01",
+   "end": "2026-12-10",
+   "et_mm": 8.9,
+   "rain_mm": 99.1,
+   "deficit_mm": -90.2,
+   "status": "nodata",
+   "pct": 0,
+   "normal_mm": 13.1,
+   "baseline_years": 25
+  }
+ ],
+ "hectares": {
+  "crop_ha": 5268,
+  "wheat_ha": 979,
+  "maize_ha": 2272,
+  "irrigated_ha": 0
+ },
+ "et_method": "fao56_power",
+ "status_basis": "irrigated winter cereals",
+ "sources": {
+  "water_demand": "Reference evapotranspiration (FAO-56 Penman-Monteith) from NASA POWER daily weather",
+  "rain": "NASA POWER daily bias-corrected precipitation (PRECTOTCORR, MERRA-2)",
+  "cropland": "ESA WorldCover 2021 v200, class 40 cropland, 10 m"
+ },
+ "generated_at": "2026-12-14T18:05:29Z"
+}

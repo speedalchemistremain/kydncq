@@ -1,0 +1,87 @@
+{
+ "uc_id": "PK.KP.SHA.BISHAM",
+ "name_en": "Bisham",
+ "district_id": "PK.KP.SHA",
+ "dekads": [
+  {
+   "start": "2026-10-11",
+   "end": "2026-10-20",
+   "et_mm": 20.5,
+   "rain_mm": 21.8,
+   "deficit_mm": -1.3,
+   "status": "green",
+   "pct": 8,
+   "normal_mm": 13.4,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-10-21",
+   "end": "2026-10-31",
+   "et_mm": 22.6,
+   "rain_mm": 4.1,
+   "deficit_mm": 18.5,
+   "status": "amber",
+   "pct": 42,
+   "normal_mm": 18.9,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-01",
+   "end": "2026-11-10",
+   "et_mm": 16.0,
+   "rain_mm": 2.7,
+   "deficit_mm": 13.3,
+   "status": "amber",
+   "pct": 50,
+   "normal_mm": 13.3,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "et_mm": 9.6,
+   "rain_mm": 84.8,
+   "deficit_mm": -75.2,
+   "status": "green",
+   "pct": 4,
+   "normal_mm": 14.1,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-21",
+   "end": "2026-11-30",
+   "et_mm": 11.3,
+   "rain_mm": 0.0,
+   "deficit_mm": 11.3,
+   "status": "amber",
+   "pct": 36,
+   "normal_mm": 12.9,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-12-01",
+   "end": "2026-12-10",
+   "et_mm": 5.2,
+   "rain_mm": 113.8,
+   "deficit_mm": -108.6,
+   "status": "green",
+   "pct": 0,
+   "normal_mm": 8.3,
+   "baseline_years": 25
+  }
+ ],
+ "hectares": {
+  "crop_ha": 510,
+  "wheat_ha": 2,
+  "maize_ha": 12,
+  "irrigated_ha": 1
+ },
+ "et_method": "fao56_power",
+ "status_basis": "irrigated winter cereals",
+ "sources": {
+  "water_demand": "Reference evapotranspiration (FAO-56 Penman-Monteith) from NASA POWER daily weather",
+  "rain": "NASA POWER daily bias-corrected precipitation (PRECTOTCORR, MERRA-2)",
+  "cropland": "ESA WorldCover 2021 v200, class 40 cropland, 10 m"
+ },
+ "generated_at": "2026-12-14T18:05:29Z"
+}

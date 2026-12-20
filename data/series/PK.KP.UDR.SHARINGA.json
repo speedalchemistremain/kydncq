@@ -1,0 +1,87 @@
+{
+ "uc_id": "PK.KP.UDR.SHARINGA",
+ "name_en": "Sharingal",
+ "district_id": "PK.KP.UDR",
+ "dekads": [
+  {
+   "start": "2026-10-11",
+   "end": "2026-10-20",
+   "et_mm": 15.2,
+   "rain_mm": 17.2,
+   "deficit_mm": -2.0,
+   "status": "green",
+   "pct": 12,
+   "normal_mm": 16.2,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-10-21",
+   "end": "2026-10-31",
+   "et_mm": 19.4,
+   "rain_mm": 1.8,
+   "deficit_mm": 17.6,
+   "status": "amber",
+   "pct": 48,
+   "normal_mm": 18.4,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-01",
+   "end": "2026-11-10",
+   "et_mm": 12.7,
+   "rain_mm": 14.2,
+   "deficit_mm": -1.5,
+   "status": "green",
+   "pct": 36,
+   "normal_mm": 7.5,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "et_mm": 8.5,
+   "rain_mm": 43.4,
+   "deficit_mm": -34.9,
+   "status": "green",
+   "pct": 8,
+   "normal_mm": 8.9,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-21",
+   "end": "2026-11-30",
+   "et_mm": 11.0,
+   "rain_mm": 0.1,
+   "deficit_mm": 10.9,
+   "status": "amber",
+   "pct": 60,
+   "normal_mm": 10.5,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-12-01",
+   "end": "2026-12-10",
+   "et_mm": 4.9,
+   "rain_mm": 88.2,
+   "deficit_mm": -83.3,
+   "status": "green",
+   "pct": 0,
+   "normal_mm": 8.1,
+   "baseline_years": 25
+  }
+ ],
+ "hectares": {
+  "crop_ha": 2493,
+  "wheat_ha": 4,
+  "maize_ha": 64,
+  "irrigated_ha": 14
+ },
+ "et_method": "fao56_power",
+ "status_basis": "irrigated winter cereals",
+ "sources": {
+  "water_demand": "Reference evapotranspiration (FAO-56 Penman-Monteith) from NASA POWER daily weather",
+  "rain": "NASA POWER daily bias-corrected precipitation (PRECTOTCORR, MERRA-2)",
+  "cropland": "ESA WorldCover 2021 v200, class 40 cropland, 10 m"
+ },
+ "generated_at": "2026-12-14T18:05:29Z"
+}

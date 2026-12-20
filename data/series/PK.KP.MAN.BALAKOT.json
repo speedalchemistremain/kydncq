@@ -1,0 +1,87 @@
+{
+ "uc_id": "PK.KP.MAN.BALAKOT",
+ "name_en": "Balakot",
+ "district_id": "PK.KP.MAN",
+ "dekads": [
+  {
+   "start": "2026-10-11",
+   "end": "2026-10-20",
+   "et_mm": 14.5,
+   "rain_mm": 20.2,
+   "deficit_mm": -5.7,
+   "status": "green",
+   "pct": 12,
+   "normal_mm": 8.8,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-10-21",
+   "end": "2026-10-31",
+   "et_mm": 17.0,
+   "rain_mm": 4.6,
+   "deficit_mm": 12.4,
+   "status": "amber",
+   "pct": 36,
+   "normal_mm": 15.2,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-01",
+   "end": "2026-11-10",
+   "et_mm": 14.2,
+   "rain_mm": 2.6,
+   "deficit_mm": 11.6,
+   "status": "amber",
+   "pct": 56,
+   "normal_mm": 10.0,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "et_mm": 5.6,
+   "rain_mm": 62.9,
+   "deficit_mm": -57.3,
+   "status": "green",
+   "pct": 4,
+   "normal_mm": 9.2,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-21",
+   "end": "2026-11-30",
+   "et_mm": 5.3,
+   "rain_mm": 0.3,
+   "deficit_mm": 5.0,
+   "status": "amber",
+   "pct": 36,
+   "normal_mm": 7.9,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-12-01",
+   "end": "2026-12-10",
+   "et_mm": 3.5,
+   "rain_mm": 62.9,
+   "deficit_mm": -59.4,
+   "status": "green",
+   "pct": 4,
+   "normal_mm": 5.4,
+   "baseline_years": 25
+  }
+ ],
+ "hectares": {
+  "crop_ha": 1931,
+  "wheat_ha": 395,
+  "maize_ha": 224,
+  "irrigated_ha": 7
+ },
+ "et_method": "fao56_power",
+ "status_basis": "irrigated winter cereals",
+ "sources": {
+  "water_demand": "Reference evapotranspiration (FAO-56 Penman-Monteith) from NASA POWER daily weather",
+  "rain": "NASA POWER daily bias-corrected precipitation (PRECTOTCORR, MERRA-2)",
+  "cropland": "ESA WorldCover 2021 v200, class 40 cropland, 10 m"
+ },
+ "generated_at": "2026-12-14T18:05:29Z"
+}

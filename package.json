@@ -1,0 +1,18 @@
+{
+  "name": "kp-open-farm-atlas",
+  "private": true,
+  "description": "Dev tooling only (tests, preview server). The site itself has no build step and no runtime dependencies.",
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "serve": "node scripts/static-server.mjs _site 4317",
+    "lint": "node scripts/lint.mjs",
+    "test:unit": "node --test tests/unit/*.test.js",
+    "test:data": "node --test tests/data/*.test.js && node scripts/run-python.mjs -m unittest discover -s tests/data -p test_contract.py",
+    "test:e2e": "playwright test",
+    "test": "npm run lint && npm run test:unit && npm run test:data && npm run test:e2e"
+  },
+  "dependencies": { "@google/genai": "3.11.1" },
+  "devDependencies": { "@playwright/test": "1.57.0" }
+}

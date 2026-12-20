@@ -1,0 +1,86 @@
+{
+ "district_id": "PK.KP.SWT",
+ "name_en": "Swat",
+ "dekads": [
+  {
+   "start": "2026-10-11",
+   "end": "2026-10-20",
+   "et_mm": 18.1,
+   "rain_mm": 20.7,
+   "deficit_mm": -2.6,
+   "status": "green",
+   "pct": 16,
+   "normal_mm": 21.7,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-10-21",
+   "end": "2026-10-31",
+   "et_mm": 23.6,
+   "rain_mm": 4.4,
+   "deficit_mm": 19.2,
+   "status": "amber",
+   "pct": 32,
+   "normal_mm": 21.6,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-01",
+   "end": "2026-11-10",
+   "et_mm": 18.0,
+   "rain_mm": 2.6,
+   "deficit_mm": 15.4,
+   "status": "amber",
+   "pct": 56,
+   "normal_mm": 13.6,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "et_mm": 12.3,
+   "rain_mm": 56.8,
+   "deficit_mm": -44.5,
+   "status": "green",
+   "pct": 8,
+   "normal_mm": 14.7,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-21",
+   "end": "2026-11-30",
+   "et_mm": 15.6,
+   "rain_mm": 0.0,
+   "deficit_mm": 15.6,
+   "status": "amber",
+   "pct": 60,
+   "normal_mm": 14.3,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-12-01",
+   "end": "2026-12-10",
+   "et_mm": 7.4,
+   "rain_mm": 113.7,
+   "deficit_mm": -106.3,
+   "status": "green",
+   "pct": 0,
+   "normal_mm": 11.4,
+   "baseline_years": 25
+  }
+ ],
+ "hectares": {
+  "crop_ha": 23641,
+  "wheat_ha": 2914,
+  "maize_ha": 2603,
+  "irrigated_ha": 77
+ },
+ "et_method": "fao56_power",
+ "status_basis": "irrigated winter cereals",
+ "sources": {
+  "water_demand": "Reference evapotranspiration (FAO-56 Penman-Monteith) from NASA POWER daily weather",
+  "rain": "NASA POWER daily bias-corrected precipitation (PRECTOTCORR, MERRA-2)",
+  "cropland": "ESA WorldCover 2021 v200, class 40 cropland, 10 m"
+ },
+ "generated_at": "2026-12-14T18:05:29Z"
+}

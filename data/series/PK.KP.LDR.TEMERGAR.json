@@ -1,0 +1,87 @@
+{
+ "uc_id": "PK.KP.LDR.TEMERGAR",
+ "name_en": "Temergara",
+ "district_id": "PK.KP.LDR",
+ "dekads": [
+  {
+   "start": "2026-10-11",
+   "end": "2026-10-20",
+   "et_mm": 23.7,
+   "rain_mm": 22.2,
+   "deficit_mm": 1.5,
+   "status": "nodata",
+   "pct": 16,
+   "normal_mm": 25.1,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-10-21",
+   "end": "2026-10-31",
+   "et_mm": 27.1,
+   "rain_mm": 2.7,
+   "deficit_mm": 24.4,
+   "status": "nodata",
+   "pct": 42,
+   "normal_mm": 25.4,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-01",
+   "end": "2026-11-10",
+   "et_mm": 20.3,
+   "rain_mm": 3.2,
+   "deficit_mm": 17.1,
+   "status": "nodata",
+   "pct": 52,
+   "normal_mm": 16.1,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "et_mm": 15.4,
+   "rain_mm": 33.8,
+   "deficit_mm": -18.4,
+   "status": "nodata",
+   "pct": 16,
+   "normal_mm": 15.4,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-21",
+   "end": "2026-11-30",
+   "et_mm": 18.0,
+   "rain_mm": 0.0,
+   "deficit_mm": 18.0,
+   "status": "nodata",
+   "pct": 64,
+   "normal_mm": 15.9,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-12-01",
+   "end": "2026-12-10",
+   "et_mm": 8.9,
+   "rain_mm": 99.1,
+   "deficit_mm": -90.2,
+   "status": "nodata",
+   "pct": 0,
+   "normal_mm": 13.2,
+   "baseline_years": 25
+  }
+ ],
+ "hectares": {
+  "crop_ha": 7224,
+  "wheat_ha": 1181,
+  "maize_ha": 462,
+  "irrigated_ha": 0
+ },
+ "et_method": "fao56_power",
+ "status_basis": "irrigated winter cereals",
+ "sources": {
+  "water_demand": "Reference evapotranspiration (FAO-56 Penman-Monteith) from NASA POWER daily weather",
+  "rain": "NASA POWER daily bias-corrected precipitation (PRECTOTCORR, MERRA-2)",
+  "cropland": "ESA WorldCover 2021 v200, class 40 cropland, 10 m"
+ },
+ "generated_at": "2026-12-14T18:05:29Z"
+}

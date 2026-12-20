@@ -1,0 +1,54 @@
+<!-- 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://unpkg.com https://cdn.jsdelivr.net https://cdn.plot.ly; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://server.arcgisonline.com https://unpkg.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b3d91">
+  <meta name="description" content="How to read the KP Open Farm Atlas: what the colours mean, how to find a union council, what the numbers are, and what the map cannot tell you.">
+  <title>Guide · KP Open Farm Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">
+      <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-satellite"/></svg></span>
+      <span class="brand-text">
+        <b data-i18n="app_title">KP Open Farm Atlas</b>
+        <span data-i18n="app_tagline">NASA Space Apps Challenge 2026</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="./" data-i18n="nav_atlas">Atlas</a>
+      <a href="guide.html" aria-current="page" data-i18n="guide">Guide</a>
+      <a href="methods.html" data-i18n="methods">Methods</a>
+      <a href="globe.html" data-i18n="view_3d">3D globe</a>
+    </nav>
+    <div class="toolbar">
+      <label class="field">
+        <svg class="icon icon-sm" aria-hidden="true"><use href="#i-globe"/></svg>
+        <select id="langSelect" aria-label="Language">
+          <option value="en">English</option>
+          <option value="ur">اردو</option>
+          <option value="ps">پښتو</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main class="doc-wrap">
+    <article class="doc" id="doc"></article>
+  </main>
+  <script src="js/icons.js"></script>
+  <script src="js/services/errors.js"></script>
+  <script src="js/guide.js"></script>
+</body>
+</html>

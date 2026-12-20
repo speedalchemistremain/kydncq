@@ -1,0 +1,87 @@
+{
+ "uc_id": "PK.KP.KOH.LACHI",
+ "name_en": "Lachi",
+ "district_id": "PK.KP.KOH",
+ "dekads": [
+  {
+   "start": "2026-10-11",
+   "end": "2026-10-20",
+   "et_mm": 29.2,
+   "rain_mm": 28.3,
+   "deficit_mm": 0.9,
+   "status": "amber",
+   "pct": 4,
+   "normal_mm": 33.5,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-10-21",
+   "end": "2026-10-31",
+   "et_mm": 32.1,
+   "rain_mm": 1.1,
+   "deficit_mm": 31.0,
+   "status": "red",
+   "pct": 36,
+   "normal_mm": 34.6,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-01",
+   "end": "2026-11-10",
+   "et_mm": 27.0,
+   "rain_mm": 0.1,
+   "deficit_mm": 26.9,
+   "status": "amber",
+   "pct": 40,
+   "normal_mm": 28.4,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "et_mm": 23.3,
+   "rain_mm": 2.9,
+   "deficit_mm": 20.4,
+   "status": "amber",
+   "pct": 40,
+   "normal_mm": 23.6,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-21",
+   "end": "2026-11-30",
+   "et_mm": 23.4,
+   "rain_mm": 0.0,
+   "deficit_mm": 23.4,
+   "status": "amber",
+   "pct": 64,
+   "normal_mm": 21.1,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-12-01",
+   "end": "2026-12-10",
+   "et_mm": 14.4,
+   "rain_mm": 15.2,
+   "deficit_mm": -0.8,
+   "status": "green",
+   "pct": 4,
+   "normal_mm": 21.9,
+   "baseline_years": 25
+  }
+ ],
+ "hectares": {
+  "crop_ha": 14748,
+  "wheat_ha": 8756,
+  "maize_ha": 1,
+  "irrigated_ha": 3
+ },
+ "et_method": "fao56_power",
+ "status_basis": "irrigated winter cereals",
+ "sources": {
+  "water_demand": "Reference evapotranspiration (FAO-56 Penman-Monteith) from NASA POWER daily weather",
+  "rain": "NASA POWER daily bias-corrected precipitation (PRECTOTCORR, MERRA-2)",
+  "cropland": "ESA WorldCover 2021 v200, class 40 cropland, 10 m"
+ },
+ "generated_at": "2026-12-14T18:05:29Z"
+}

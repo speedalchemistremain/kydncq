@@ -1,0 +1,87 @@
+{
+ "uc_id": "PK.KP.SWB.RAZAR",
+ "name_en": "Razar",
+ "district_id": "PK.KP.SWB",
+ "dekads": [
+  {
+   "start": "2026-10-11",
+   "end": "2026-10-20",
+   "et_mm": 28.2,
+   "rain_mm": 25.0,
+   "deficit_mm": 3.2,
+   "status": "amber",
+   "pct": 16,
+   "normal_mm": 31.6,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-10-21",
+   "end": "2026-10-31",
+   "et_mm": 31.1,
+   "rain_mm": 5.6,
+   "deficit_mm": 25.5,
+   "status": "amber",
+   "pct": 32,
+   "normal_mm": 33.2,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-01",
+   "end": "2026-11-10",
+   "et_mm": 26.9,
+   "rain_mm": 0.2,
+   "deficit_mm": 26.7,
+   "status": "amber",
+   "pct": 52,
+   "normal_mm": 26.6,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "et_mm": 23.7,
+   "rain_mm": 7.6,
+   "deficit_mm": 16.1,
+   "status": "amber",
+   "pct": 40,
+   "normal_mm": 22.0,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-11-21",
+   "end": "2026-11-30",
+   "et_mm": 21.7,
+   "rain_mm": 0.0,
+   "deficit_mm": 21.7,
+   "status": "amber",
+   "pct": 70,
+   "normal_mm": 19.0,
+   "baseline_years": 25
+  },
+  {
+   "start": "2026-12-01",
+   "end": "2026-12-10",
+   "et_mm": 14.2,
+   "rain_mm": 20.6,
+   "deficit_mm": -6.4,
+   "status": "green",
+   "pct": 8,
+   "normal_mm": 17.9,
+   "baseline_years": 25
+  }
+ ],
+ "hectares": {
+  "crop_ha": 28917,
+  "wheat_ha": 10197,
+  "maize_ha": 3252,
+  "irrigated_ha": 2
+ },
+ "et_method": "fao56_power",
+ "status_basis": "irrigated winter cereals",
+ "sources": {
+  "water_demand": "Reference evapotranspiration (FAO-56 Penman-Monteith) from NASA POWER daily weather",
+  "rain": "NASA POWER daily bias-corrected precipitation (PRECTOTCORR, MERRA-2)",
+  "cropland": "ESA WorldCover 2021 v200, class 40 cropland, 10 m"
+ },
+ "generated_at": "2026-12-14T18:05:29Z"
+}
